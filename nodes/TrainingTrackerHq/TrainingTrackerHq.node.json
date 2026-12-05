@@ -1,0 +1,19 @@
+{
+	"node": "n8n-nodes-trainingtrackerhq.trainingTrackerHq",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity", "Utility"],
+	"alias": ["TrainingTrackerHQ", "training", "certifications", "compliance", "OSHA", "EHS"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://trainingtrackerhq.com/integrations/zapier"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://trainingtrackerhq.com/integrations/zapier"
+			}
+		]
+	}
+}

@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-trainingtrackerhq",
+  "version": "0.1.0",
+  "description": "n8n community node for TrainingTrackerHQ — watch expiring employee certifications, look up employees, list training items, and log training completions.",
+  "keywords": [
+    "n8n-community-node-package",
+    "trainingtrackerhq",
+    "training-tracker",
+    "certifications",
+    "compliance",
+    "ehs",
+    "hr"
+  ],
+  "license": "MIT",
+  "homepage": "https://trainingtrackerhq.com/integrations/zapier",
+  "author": {
+    "name": "TrainingTrackerHQ",
+    "email": "support@trainingtrackerhq.com",
+    "url": "https://trainingtrackerhq.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trainingtrackerhq/n8n-nodes-trainingtrackerhq.git"
+  },
+  "bugs": {
+    "url": "https://github.com/trainingtrackerhq/n8n-nodes-trainingtrackerhq/issues"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run lint && npm run build && npm test"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/TrainingTrackerHqApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/TrainingTrackerHq/TrainingTrackerHq.node.js"
+    ]
+  },
+  "engines": {
+    "node": ">=20.15"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.4.3",
+    "eslint": "9.29.0",
+    "n8n-workflow": "3.4.2",
+    "typescript": "5.9.3"
+  }
+}
